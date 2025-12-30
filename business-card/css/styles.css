@@ -1,0 +1,22 @@
+body{
+    margin:20px;
+    font-family: Verdana, Tahoma, sans-serif;
+}
+.pfp{
+    width:150px;
+    height:150px;
+}
+.card{
+    border: 1px solid #ff758f;
+    padding: 20px;
+    display:flex;
+    justify-content: space-around;
+    width:450px;
+    margin: 0 auto 0 auto;
+    text-align: center;
+    color: black;
+    background-color: #ff758f;
+    border-radius: 5px;
+}
+
+
