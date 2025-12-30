@@ -1,0 +1,3 @@
+This directory is consist of two folders and one html file and this project is made just for my learning journey and nothing else so no need to look deep after it 
+so lets back to the content one folder named css is consist of css and the other one is for image as it shows and the html is for structure 
+this is actually a personal card i made through youtube lectures from scrimba and that's all guys 🤡...
